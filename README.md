@@ -3,9 +3,9 @@
 High school developer, designer, and tech enthusiast based in California. I build custom web applications, design visual identities, and manage digital brand infrastructure.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
-  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
-  <img alt="github contribution grid snake animation" src="https://githubusercontent.com" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LinaYorda/LinaYorda/output/snake-light.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LinaYorda/LinaYorda/output/snake-light.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/LinaYorda/LinaYorda/output/snake-light.svg" />
 </picture>
 
 ---
