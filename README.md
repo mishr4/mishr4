@@ -1,7 +1,12 @@
 # Hi there, I'm Alex Mishra 👋
 
 High school developer, designer, and tech enthusiast based in California. I build custom web applications, design visual identities, and manage digital brand infrastructure.
-<img src="https://raw.githubusercontent.com/LinaYorda/LinaYorda/output/snake-light.svg" alt="Description of the animated GIF" width="400" height="300">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
+  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
+  <img alt="github contribution grid snake animation" src="https://githubusercontent.com" />
+</picture>
 
 ---
 
@@ -18,49 +23,50 @@ High school developer, designer, and tech enthusiast based in California. I buil
 ### tech stack & tools
 
 **languages & web**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![Lua](https://shields.io)
 
 **design & creative**  
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
+![Figma](https://shields.io)
+![Adobe Illustrator](https://shields.io)
 
 **backend & inf**  
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Supabase](https://shields.io)
+![Vercel](https://shields.io)
 
 ---
 
 #### I also do **professional** work! if capital letters are your thing.
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mishr4&show_icons=true&theme=radial&hide_border=true" alt="mishr4's GitHub stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mishr4&layout=compact&theme=radial&hide_border=true" alt="Top Languages" width="49%" />
+  <img src="https://vercel.app" alt="mishr4's GitHub stats" width="49%" />
+  <img src="https://vercel.app" alt="Top Languages" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mishr4&theme=radial&hide_border=true" alt="GitHub Streak" />
+  <img src="https://herokuapp.com" alt="GitHub Streak" />
 </p>
+
 ---
 
 ### socials
 <p align="left">
   <!-- YouTube -->
-  <a href="https://youtube.com/@tagnz" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  <a href="https://youtube.com" target="_blank">
+    <img src="https://shields.io" alt="YouTube" />
   </a>
   <!-- X / Twitter -->
-  <a href="https://x.com/mavionx" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  <a href="https://x.com" target="_blank">
+    <img src="https://shields.io" alt="X" />
   </a>
   <!-- Discord -->
-  <a href="[https://discord.gg/YOUR_INVITE](https://discord.gg/CzuwBqBEQW)twi" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  <a href="https://discord.gg" target="_blank">
+    <img src="https://shields.io" alt="Discord" />
   </a>
   <!-- Twitch -->
-  <a href="https://twitch.tv/tagnzz" target="_blank">
-    <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" />
+  <a href="https://twitch.tv" target="_blank">
+    <img src="https://shields.io" alt="Twitch" />
   </a>
 </p>
 
@@ -68,7 +74,9 @@ High school developer, designer, and tech enthusiast based in California. I buil
 alex@mishr4:~$ neofetch
        .---.         OS: California, USA
       /     \        Role: Developer & Designer
+
      |  (o)  |       Organization: The Mavion Corporation (tmc.gg)
       \     /        Radio Station: TTM Radio
        `---'         Core Tech: JS, Lua, Supabase, Vercel, Figma
                      Status: Building modern web & media systems
+```
