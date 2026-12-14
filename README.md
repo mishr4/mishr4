@@ -1,6 +1,7 @@
 # Hi there, I'm Alex Mishra 👋
 
 High school developer, designer, and tech enthusiast based in California. I build custom web applications, design visual identities, and manage digital brand infrastructure.
+<img src="https://raw.githubusercontent.com/LinaYorda/LinaYorda/output/snake-light.svg" alt="Description of the animated GIF" width="400" height="300">
 
 ---
 
